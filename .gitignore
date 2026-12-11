@@ -1,0 +1,27 @@
+pdf/
+sample/
+__pycache__/
+*.done
+
+# Over GitHub's 100MB file limit. The row-split copies are cells-*.csv and statements-*.csv.
+cells.csv
+statements.csv
+
+# One-off probes.
+probe_*.py
+audit_gap.py
+
+# Working copies already merged into the main tables.
+cells_national.csv
+cells_gap.csv
+cells_gap3.csv
+cells_gap4.csv
+statements_national.csv
+statements_gap.csv
+statements_gap3.csv
+statements_gap4.csv
+parsed_national.csv
+parsed_bulk.csv
+parsed_gap.csv
+parsed_gap3.csv
+parsed_gap4.csv
